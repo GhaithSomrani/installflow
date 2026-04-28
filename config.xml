@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+	<name>installflow</name>
+	<displayName><![CDATA[Installment Plan Management System]]></displayName>
+	<version><![CDATA[1.0.0]]></version>
+	<description><![CDATA[A system component that enables partner employees to request and manage installment-based payment plans for purchases made on the platform. The module captures request data, collects required documentation, and supports structured validation and approval workflows.]]></description>
+	<author><![CDATA[Ghaith Somrani]]></author>
+	<tab><![CDATA[payments_gateways]]></tab>
+	<is_configurable>1</is_configurable>
+	<need_instance>1</need_instance>
+</module>
